@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Planera din vistelse på Bright Hotel. Skicka en bokningsförfrågan.">
+  <title>Boka rum | Bright Hotel</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css"><script src="js/script.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Hoppa till innehåll</a>
+<header class="site-header"><div class="container header-inner">
+  <a class="brand" href="index.html"><span class="brand-mark">B</span><span>BRIGHT <small>HOTEL</small></span></a>
+  <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Öppna meny"><span></span><span></span><span></span></button>
+  <nav class="primary-nav" id="primary-nav" aria-label="Huvudmeny"><a href="index.html">Hem</a><a class="active" aria-current="page" href="boka.html">Boka</a><a href="hitta.html">Hitta</a><a href="kontakta.html">Kontakta oss</a><a class="nav-cta" href="boka.html">Boka rum</a></nav>
+</div></header>
+<main id="main">
+  <section class="page-hero booking-hero"><div class="container page-hero-content"><p class="eyebrow light">DIN VISTELSE BÖRJAR HÄR</p><h1>Boka ett rum<br><em>och känn dig hemma</em></h1><p>Berätta när du vill komma, så tar vi nästa steg tillsammans.</p></div></section>
+  <section class="section container booking-layout">
+    <div class="booking-info"><p class="eyebrow">BOKNINGSFÖRFRÅGAN</p><h2>Vi hjälper dig<br><em>att hitta rätt</em></h2><p>Fyll i formuläret så får du en tydlig sammanställning av din förfrågan. Detta är en demonstrationssida för en skoluppgift och ingen riktig hotellbokning genomförs.</p>
+      <div class="booking-perk"><span>✦</span><div><strong>Personlig service</strong><p>Vi hjälper gärna till med frågor och önskemål.</p></div></div>
+      <div class="booking-perk"><span>✦</span><div><strong>Flexibel vistelse</strong><p>Ange dina datum och önskemål i formuläret.</p></div></div>
+      <img class="booking-side-image" src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&amp;fit=crop&amp;w=1000&amp;q=78" alt="Ljust och inbjudande hotellrum" loading="lazy">
+    </div>
+    <form class="form-card" id="booking-form">
+      <h2>Din förfrågan</h2><p class="form-intro">Fält markerade med * måste fyllas i.</p>
+      <div class="form-row"><label for="full-name">Namn *</label><input id="full-name" name="name" type="text" autocomplete="name" placeholder="Ditt fullständiga namn" required></div>
+      <div class="form-row"><label for="booking-email">E-post *</label><input id="booking-email" name="email" type="email" autocomplete="email" placeholder="namn@exempel.se" required></div>
+      <div class="form-two">
+        <div class="form-row"><label for="checkin">Incheckning *</label><input id="checkin" name="checkin" type="date" required></div>
+        <div class="form-row"><label for="checkout">Utcheckning *</label><input id="checkout" name="checkout" type="date" required></div>
+      </div>
+      <div class="form-two">
+        <div class="form-row"><label for="guests">Antal gäster</label><select id="guests" name="guests"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5 eller fler</option></select></div>
+        <div class="form-row"><label for="room">Rumstyp</label><select id="room" name="room"><option>Standardrum</option><option>Dubbelrum</option><option>Familjerum</option></select></div>
+      </div>
+      <div class="form-row"><label for="booking-message">Önskemål eller meddelande</label><textarea id="booking-message" name="message" rows="4" placeholder="Berätta gärna om särskilda önskemål..."></textarea></div>
+      <button class="button button-dark button-full" type="submit">Skicka bokningsförfrågan <span aria-hidden="true">→</span></button>
+      <p class="form-status" id="booking-status" role="status" aria-live="polite"></p>
+      <p class="small-print">Demoformulär: uppgifterna skickas inte till ett hotell.</p>
+    </form>
+  </section>
+</main>
+<footer class="site-footer"><div class="container footer-main">
+  <div><a class="brand brand-footer" href="index.html"><span class="brand-mark">B</span><span>BRIGHT <small>HOTEL</small></span></a><p class="footer-note">En varm och personlig hotellupplevelse.</p></div>
+  <div><h2>Utforska</h2><a href="index.html">Hem</a><a href="boka.html">Boka</a><a href="hitta.html">Hitta</a><a href="kontakta.html">Kontakta oss</a></div>
+  <div><h2>Kontakta oss</h2><p>Storgatan 1<br>123 45 Stad</p><a href="tel:+4612345678">0123–45 67 8</a><a href="mailto:info@brighthotel.example">info@brighthotel.example</a></div>
+  <div><h2>Öppettider</h2><p>Receptionen<br>Alla dagar, dygnet runt</p></div>
+</div><div class="container footer-bottom"><span>© <span data-year></span> Bright Hotel</span><span>Fiktivt hotell – skoluppgift.</span></div></footer>
+</body></html>

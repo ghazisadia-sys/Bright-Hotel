@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Kontakta Bright Hotel med frågor om hotellet och din vistelse.">
+  <title>Kontakta oss | Bright Hotel</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css"><script src="js/script.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Hoppa till innehåll</a>
+<header class="site-header"><div class="container header-inner">
+  <a class="brand" href="index.html"><span class="brand-mark">B</span><span>BRIGHT <small>HOTEL</small></span></a>
+  <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Öppna meny"><span></span><span></span><span></span></button>
+  <nav class="primary-nav" id="primary-nav" aria-label="Huvudmeny"><a href="index.html">Hem</a><a href="boka.html">Boka</a><a href="hitta.html">Hitta</a><a class="active" aria-current="page" href="kontakta.html">Kontakta oss</a><a class="nav-cta" href="boka.html">Boka rum</a></nav>
+</div></header>
+<main id="main">
+  <section class="page-hero contact-hero"><div class="container page-hero-content"><p class="eyebrow light">VI FINNS HÄR FÖR DIG</p><h1>Hej, vad kan<br><em>vi hjälpa dig med?</em></h1><p>Du är alltid välkommen att höra av dig. Vi hjälper dig gärna.</p></div></section>
+  <section class="section container contact-layout">
+    <div class="contact-details"><p class="eyebrow">KONTAKTA BRIGHT HOTEL</p><h2>Vi ser fram emot<br><em>att höra från dig</em></h2><p>Har du frågor om en vistelse, våra rum eller området? Skicka ett meddelande eller kontakta oss direkt.</p>
+      <div class="contact-item"><span class="contact-icon">⌖</span><div><strong>Besöksadress</strong><p>Storgatan 1<br>123 45 Stad, Sverige</p></div></div>
+      <div class="contact-item"><span class="contact-icon">☎</span><div><strong>Telefon</strong><p><a href="tel:+4612345678">0123–45 67 8</a></p></div></div>
+      <div class="contact-item"><span class="contact-icon">✉</span><div><strong>E-post</strong><p><a href="mailto:info@brighthotel.example">info@brighthotel.example</a></p></div></div>
+      <div class="contact-item"><span class="contact-icon">◷</span><div><strong>Reception</strong><p>Öppen alla dagar, dygnet runt</p></div></div>
+    </div>
+    <form class="form-card" id="contact-form">
+      <h2>Skicka ett meddelande</h2><p class="form-intro">Vi återkommer så snart vi kan.</p>
+      <div class="form-row"><label for="contact-name">Ditt namn *</label><input id="contact-name" name="name" type="text" autocomplete="name" required placeholder="För- och efternamn"></div>
+      <div class="form-row"><label for="contact-email">E-postadress *</label><input id="contact-email" name="email" type="email" autocomplete="email" required placeholder="namn@exempel.se"></div>
+      <div class="form-row"><label for="subject">Ämne</label><select id="subject" name="subject"><option>Allmän fråga</option><option>Fråga om bokning</option><option>Rum och faciliteter</option><option>Övrigt</option></select></div>
+      <div class="form-row"><label for="contact-message">Meddelande *</label><textarea id="contact-message" name="message" rows="5" required placeholder="Skriv ditt meddelande här..."></textarea></div>
+      <button class="button button-dark button-full" type="submit">Skicka meddelande <span aria-hidden="true">→</span></button>
+      <p class="form-status" id="contact-status" role="status" aria-live="polite"></p>
+      <p class="small-print">Demoformulär för skoluppgift. Inga uppgifter skickas eller sparas.</p>
+    </form>
+</section>
+</main>
+<footer class="site-footer">
+
+  <div class="container footer-main">
+
+    <div>
+
+      <a class="brand brand-footer" href="index.html">
+
+        <span class="brand-mark">B</span>
+
+        <span>BRIGHT <small>HOTEL</small></span>
+
+      </a>
+
+      <p class="footer-note">En varm och personlig hotellupplevelse.</p>
+
+    </div>
+
+    <div>
+
+      <h2>Utforska</h2>
+
+      <a href="index.html">Hem</a>
+
+      <a href="boka.html">Boka</a>
+
+      <a href="hitta.html">Hitta</a>
+
+      <a href="kontakta.html">Kontakta oss</a>
+
+    </div>
+
+    <div>
+
+      <h2>Kontakta oss</h2>
+
+      <p>Storgatan 1<br>123 45 Stad</p>
+
+      <p>0123-45 67 8</p>
+
+      <p>info@brighthotel.example</p>
+
+    </div>
+
+    <div>
+
+      <h2>Öppettider</h2>
+
+      <p>Receptionen<br>Alla dagar, dygnet runt</p>
+
+    </div>
+
+  </div>
+
+  <div class="container footer-bottom">
+
+    <span>© <span data-year></span> Bright Hotel</span>
+
+    <span>Fiktivt hotell – skoluppgift.</span>
+
+  </div>
+
+</footer>
+
